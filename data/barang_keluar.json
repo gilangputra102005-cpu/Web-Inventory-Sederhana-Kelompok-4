@@ -1,0 +1,20 @@
+[
+  {
+    "kode": "001",
+    "nama": "Laptop",
+    "jumlah": 1,
+    "tanggal": "2026-01-04",
+    "tujuan": "cikarang",
+    "ket": "",
+    "created_at": "2026-01-04T15:17:52.589970"
+  },
+  {
+    "kode": "002",
+    "nama": "Tv",
+    "jumlah": 3,
+    "tanggal": "2026-01-04",
+    "tujuan": "Jakarta",
+    "ket": "",
+    "created_at": "2026-01-04T16:27:38.116095"
+  }
+]
